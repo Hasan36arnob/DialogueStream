@@ -9,13 +9,11 @@ lib64/
 pip-selfcheck.json
 
 # IDE files
-.vscode/
 .idea/
 *.iml
 *.pyc
 
 # Environment variables
-.env
 
 # Compiled Python files
 *.pyc
@@ -23,3 +21,4 @@ pip-selfcheck.json
 # Dependency directories
 node_modules/
 /dist/
+config.bat
